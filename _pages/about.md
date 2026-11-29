@@ -32,7 +32,6 @@ My research interests include Distributionally Robust Optimization and Conic Pro
 
 # 🎖 Honors and Awards
 -	Second Prize of the People’s Scholarship, Nanjing University, 2023
--	The three-grade award with my thesis on the "Xueshi Cup" academic thesis competition, School of Management and Engineering, 2023
 -	First Prize of the People’s Scholarship, Nanjing University, 2022
 -	National Training Program of Innovation for Undergraduates, Nanjing University, 2022
 -	Excellent Award of National Industrial Engineering Course Design Competition, 2022
