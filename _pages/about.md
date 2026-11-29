@@ -41,6 +41,10 @@ My research interests include Distributionally Robust Optimization and Conic Pro
 - *2020.09 - 2024.06*, B.Eng. in Industrial Engineering, School of Management and Engineering, Nanjing University, China 
 
 # 🧑‍🏫 Teaching Experience
+**The Hong Kong Polytechnic University**
+
+- *2026 Fall*, LGT6201: Optimization Models and Methodologies, TA
+- *2026 Fall*, LGT6004: Strategic Supply Chain and Logistics Management, TA
 
 # 💻 Working Experience
 
