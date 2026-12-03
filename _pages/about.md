@@ -28,7 +28,6 @@ My research interests include Distributionally Robust Optimization and Conic Pro
 
 # 📄 Working Papers
 - "A Computational Study for Two-Stage Distributionally Robust Optimization under Moment Ambiguity," with Jianqiang Cheng and Kai Pan. Submitted, 2026.
-- "Distributionally Robust Chance-Constrained Linear Matrix Inequalities under Moment Ambiguity," with Fengjie Liang, Jianqiang Cheng, and Kai Pan. Submitted, 2026.
 
 # 🎖 Honors and Awards
 -	Second Prize of the People’s Scholarship, Nanjing University, 2023
